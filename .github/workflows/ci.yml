@@ -73,7 +73,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - if: matrix.php == '8.2'
-        uses: extdn/github-actions-m2/magento-unit-tests/8.2@98c07d7738dc0a337c51fe608f9bbf48b83baee2
+        uses: extdn/github-actions-m2/magento-unit-tests/8.2@72217bd3d1d0e2643f3567c3f5cda61661138e95
         with:
           module_name: ${{ env.MODULE_NAME }}
           composer_name: ${{ env.COMPOSER_NAME }}
